@@ -21,7 +21,7 @@ interactions with the CI orceshtrator will be abstracted so that plugins can be 
 and activated for various popular platforms such as GitHub, Gitlab, and Circle.
 
 
-# Who is GoSH for?
+# Who is GoSSHare for?
 It is primarily meant for coordinating development on a team that has a constrained 
 number of Device Under Test (DUT) workstations that also need to be leveraged as 
 CI runners. When dealing with hardware and embedded development, space and board
